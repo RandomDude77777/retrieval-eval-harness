@@ -1,0 +1,36 @@
+[project]
+name = "retrieval-eval-harness"
+version = "0.0.0"
+description = "Benchmark comparing dense/BM25/hybrid retrieval on BEIR and a custom ugly-document corpus."
+requires-python = ">=3.11"
+dependencies = [
+    "sentence-transformers",
+    "numpy",
+    "matplotlib",
+    "bm25s",
+    "anthropic",
+    "datasets",
+]
+
+[project.optional-dependencies]
+ragas = [
+    "ragas",
+]
+
+[tool.setuptools.packages.find]
+include = [
+    "benchmarks*",
+    "chunking*",
+    "corpora*",
+    "eval*",
+    "optimizer*",
+    "pipeline*",
+    "report*",
+    "retrieval_backend*",
+    "search*",
+    "viz*",
+]
+exclude = ["tests*", "docs*", "results*", "skills*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

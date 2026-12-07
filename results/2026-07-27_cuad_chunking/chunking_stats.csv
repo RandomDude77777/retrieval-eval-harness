@@ -1,0 +1,5 @@
+method,num_docs,total_chunks,mean_chunks_per_doc,mean_chunk_words,min_chunk_words,max_chunk_words,median_chunk_words,total_latency_ms,embedding_calls
+fixed_size,15,636,42.4,197.8,28,200,200,32.81,0
+recursive,15,806,53.73,140.7,1,200,160,48.84,0
+structure_aware,15,481,32.07,235.8,1,18815,67,6.24,0
+semantic,15,358,23.87,316.8,1,4916,123,9388.3,3391

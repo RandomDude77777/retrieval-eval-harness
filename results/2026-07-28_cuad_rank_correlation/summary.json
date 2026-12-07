@@ -1,0 +1,112 @@
+{
+  "n_documents": 510,
+  "n_human_queries": 36,
+  "n_synthetic_queries": 200,
+  "k": 5,
+  "retriever": "bm25",
+  "scores": {
+    "fixed_200_20": {
+      "human": 0.4444444444444444,
+      "synth_verbatim": 0.97,
+      "synth_60pct": 0.93,
+      "synth_30pct": 0.785,
+      "n_chunks": 22471.0
+    },
+    "fixed_300_75": {
+      "human": 0.4444444444444444,
+      "synth_verbatim": 0.96,
+      "synth_60pct": 0.9,
+      "synth_30pct": 0.74,
+      "n_chunks": 17903.0
+    },
+    "fixed_500_100": {
+      "human": 0.5,
+      "synth_verbatim": 0.96,
+      "synth_60pct": 0.88,
+      "synth_30pct": 0.725,
+      "n_chunks": 10156.0
+    },
+    "recursive_150": {
+      "human": 0.4722222222222222,
+      "synth_verbatim": 0.95,
+      "synth_60pct": 0.905,
+      "synth_30pct": 0.785,
+      "n_chunks": 39058.0
+    },
+    "recursive_300": {
+      "human": 0.5,
+      "synth_verbatim": 0.96,
+      "synth_60pct": 0.89,
+      "synth_30pct": 0.73,
+      "n_chunks": 18685.0
+    },
+    "structure_aware": {
+      "human": 0.4444444444444444,
+      "synth_verbatim": 0.79,
+      "synth_60pct": 0.7,
+      "synth_30pct": 0.605,
+      "n_chunks": 24090.0
+    },
+    "snap_300": {
+      "human": 0.5277777777777778,
+      "synth_verbatim": 0.945,
+      "synth_60pct": 0.885,
+      "synth_30pct": 0.735,
+      "n_chunks": 13619.0
+    },
+    "snap_500": {
+      "human": 0.4444444444444444,
+      "synth_verbatim": 0.94,
+      "synth_60pct": 0.88,
+      "synth_30pct": 0.72,
+      "n_chunks": 8263.0
+    }
+  },
+  "rankings": {
+    "human": [
+      "snap_300",
+      "fixed_500_100",
+      "recursive_300",
+      "recursive_150",
+      "fixed_200_20",
+      "fixed_300_75",
+      "structure_aware",
+      "snap_500"
+    ],
+    "synth_verbatim": [
+      "fixed_200_20",
+      "fixed_300_75",
+      "fixed_500_100",
+      "recursive_300",
+      "recursive_150",
+      "snap_300",
+      "snap_500",
+      "structure_aware"
+    ],
+    "synth_60pct": [
+      "fixed_200_20",
+      "recursive_150",
+      "fixed_300_75",
+      "recursive_300",
+      "snap_300",
+      "fixed_500_100",
+      "snap_500",
+      "structure_aware"
+    ],
+    "synth_30pct": [
+      "fixed_200_20",
+      "recursive_150",
+      "fixed_300_75",
+      "snap_300",
+      "recursive_300",
+      "fixed_500_100",
+      "snap_500",
+      "structure_aware"
+    ]
+  },
+  "kendall_tau_vs_human": {
+    "synth_verbatim": 0.14285714285714285,
+    "synth_60pct": 0.07142857142857142,
+    "synth_30pct": 0.14285714285714285
+  }
+}
